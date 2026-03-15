@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khảo sát giảng viên</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="khaosatgiangvien.js"></script>
+</head>
+<body>
+    <h2>Khảo sát đánh giá giảng viên</h2>
+        <label for="monInput">Tên môn học</label>
+        <input type="text" id="monInput" placeholder="Nhập tên môn học"><br><br>
+        <label for="giangvienInput">Tên giảng viên</label>
+        <input type="text" id="giangvienInput" placeholder="Nhập tên giáo viên"><br><br>
+        <label for="sinhvienInput">Họ tên sinh viên</label>
+        <input type="text" id="sinhvienInput" placeholder="Nhập tên sinh viên"><br><br>
+        <label>Ngày giờ gửi form: </label>
+        <span id="submitTime"></span><br><br>
+    
+    <table id="tieuchiTable" border='1'>
+        <tr>
+            <th style="width: 300px; text-align: center;">Tiêu chí</th>
+            <th>1 (Rất kém)</th>
+            <th>2 (Kém)</th>
+            <th>3 (Trung bình)</th>
+            <th>4 (Tốt)</th>
+            <th>5 (Rất tốt)</th>
+        </tr>
+        <tr>
+            <td>Khả năng truyền đạt</td>
+            <!--các nút có cùng name sẽ thuộc 1 nhóm nên chỉ chọn đc 1 cái-->
+            <td><input type="radio" name="tc1" value="1"></td>
+            <td><input type="radio" name="tc1" value="2"></td>
+            <td><input type="radio" name="tc1" value="3"></td>
+            <td><input type="radio" name="tc1" value="4"></td>
+            <td><input type="radio" name="tc1" value="5"></td>
+        </tr>
+        <tr>
+           <td>Thái độ giảng viên</td>
+            <td><input type="radio" name="tc2" value="1"></td>
+            <td><input type="radio" name="tc2" value="2"></td>
+            <td><input type="radio" name="tc2" value="3"></td>
+            <td><input type="radio" name="tc2" value="4"></td>
+            <td><input type="radio" name="tc2" value="5"></td>
+        </tr>
+        <tr>
+           <td>Sự tương tác với sinh viên</td>
+            <td><input type="radio" name="tc3" value="1"></td>
+            <td><input type="radio" name="tc3" value="2"></td>
+            <td><input type="radio" name="tc3" value="3"></td>
+            <td><input type="radio" name="tc3" value="4"></td>
+            <td><input type="radio" name="tc3" value="5"></td>
+        </tr>
+        <tr>
+           <td>Kiến thức chuyên môn</td>
+            <td><input type="radio" name="tc4" value="1"></td>
+            <td><input type="radio" name="tc4" value="2"></td>
+            <td><input type="radio" name="tc4" value="3"></td>
+            <td><input type="radio" name="tc4" value="4"></td>
+            <td><input type="radio" name="tc4" value="5"></td>
+        </tr>
+        <tr>
+           <td>Tổ chức bài giảng</td>
+            <td><input type="radio" name="tc5" value="1"></td>
+            <td><input type="radio" name="tc5" value="2"></td>
+            <td><input type="radio" name="tc5" value="3"></td>
+            <td><input type="radio" name="tc5" value="4"></td>
+            <td><input type="radio" name="tc5" value="5"></td>
+        </tr>
+        <tr>
+           <td>Khả năng giải đáp thắc mắc</td>
+           <td><input type="radio" name="tc6" value="1"></td>
+            <td><input type="radio" name="tc6" value="2"></td>
+            <td><input type="radio" name="tc6" value="3"></td>
+            <td><input type="radio" name="tc6" value="4"></td>
+            <td><input type="radio" name="tc6" value="5"></td>
+        </tr>
+        <tr>
+           <td>Sự nhiệt tình</td>
+             <td><input type="radio" name="tc7" value="1"></td>
+            <td><input type="radio" name="tc7" value="2"></td>
+            <td><input type="radio" name="tc7" value="3"></td>
+            <td><input type="radio" name="tc7" value="4"></td>
+            <td><input type="radio" name="tc7" value="5"></td>
+        </tr>
+        <tr>
+           <td>Thời gian giảng dạy phù hợp</td>
+            <td><input type="radio" name="tc8" value="1"></td>
+            <td><input type="radio" name="tc8" value="2"></td>
+            <td><input type="radio" name="tc8" value="3"></td>
+            <td><input type="radio" name="tc8" value="4"></td>
+            <td><input type="radio" name="tc8" value="5"></td>
+        </tr>
+        <tr>
+           <td>Thái độ đối với câu hỏi của sinh viên</td>
+           <td><input type="radio" name="tc9" value="1"></td>
+            <td><input type="radio" name="tc9" value="2"></td>
+            <td><input type="radio" name="tc9" value="3"></td>
+            <td><input type="radio" name="tc9" value="4"></td>
+            <td><input type="radio" name="tc9" value="5"></td>
+        </tr>
+        <tr>
+           <td>Ứng dụng công nghệ trong giảng dạy</td>
+           <td><input type="radio" name="tc10" value="1"></td>
+            <td><input type="radio" name="tc10" value="2"></td>
+            <td><input type="radio" name="tc10" value="3"></td>
+            <td><input type="radio" name="tc10" value="4"></td>
+            <td><input type="radio" name="tc10" value="5"></td>
+        </tr>
+        <tr>
+           <td>Khả năng khuyến khích tư duy sáng tạo</td>
+           <td><input type="radio" name="tc11" value="1"></td>
+            <td><input type="radio" name="tc11" value="2"></td>
+            <td><input type="radio" name="tc11" value="3"></td>
+            <td><input type="radio" name="tc11" value="4"></td>
+            <td><input type="radio" name="tc11" value="5"></td>
+        </tr>
+    </table>
+    <h2 id="dtb">Trung bình điểm của giảng viên: </h2>
+    <button id="sendButton">Gửi Khảo Sát</button>
+    <h2 id="jsonTitle" style="display: none;">Dữ liệu khảo sát dưới dạng JSON: </h2>
+    <pre id="jsonOutput"></pre>
+</body>
+</html>

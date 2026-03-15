@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ví dụ</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="vidu.js" defer></script>
+    <!-- chữ defer để giúp tải trang nhanh hơn-->
+</head>
+<body>
+    <h2>Nhập thông tin người dùng</h2>
+
+    <!--tạo form nhập thông tin người dùng-->
+    <form id="userForm">
+        <label for="nameInput">Tên của bạn: </label>
+        <input type="text" id="nameInput" placeholder="Nhập tên của bạn">
+        <br><br>
+        <label for="addInput">Địa chỉ của bạn: </label>
+        <input type="text" id="addInput" placeholder="Nhập địa chỉ của bạn"><br><br>
+        <button type="button" id="saveButton">Lưu thông tin</button>
+    </form>
+    
+    <h2>Thông tin người dùng đã nhập</h2>
+    <table border="1" style="text-align: center;", id="userTable"> 
+        <thead>
+            <tr>
+                <td>STT</td>
+                <td>Tên người dùng</td>
+                <td>Địa chỉ</td>
+                <td>Dữ liệu JSON</td>
+                <td>Xóa</td>
+            </tr>
+        </thead>
+        <tbody>
+            <!--thông tin hiện ở body sẽ code trong java-->
+        </tbody>
+    </table>
+
+    <h2>Xóa người dùng</h2>
+    <label for="deleteIndex">Nhập STT cần xóa: </label>
+    <input type="number" id="deleteIndex" placeholder="Nhập STT"><br><br>
+    <button type="button" id="deleteButton">Xóa người dùng</button>
+</body>
+</html>
